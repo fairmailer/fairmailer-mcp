@@ -1,0 +1,34 @@
+{
+  "name": "fairmailer-mcp",
+  "version": "0.3.0",
+  "description": "Official Model Context Protocol (MCP) server for FairMailer transactional email API",
+  "type": "module",
+  "bin": {
+    "fairmailer-mcp": "bin/fairmailer-mcp.mjs"
+  },
+  "files": [
+    "bin/fairmailer-mcp.mjs",
+    "server.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.3"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "fairmailer",
+    "email",
+    "transactional-email",
+    "ai-agent"
+  ],
+  "license": "MIT",
+  "homepage": "https://fairmailer.com/docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fairmailer/fairmailer-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fairmailer/fairmailer-mcp/issues"
+  }
+}
