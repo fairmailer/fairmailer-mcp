@@ -1,0 +1,29 @@
+{
+  "name": "io.github.fairmailer/fairmailer-mcp",
+  "title": "FairMailer MCP Server",
+  "description": "Send transactional emails, manage hosted templates, inspect delivery/bounce logs, manage domains, webhooks and suppressions, check domain DNS/SPF/DMARC grades, and read workspace quota from Claude, Cursor, Windsurf, Codex or Gemini CLI.",
+  "version": "0.3.0",
+  "homepage": "https://fairmailer.com",
+  "repository": {
+    "url": "https://github.com/fairmailer/fairmailer-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "fairmailer-mcp",
+      "version": "0.3.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "FAIRMAILER_API_KEY",
+          "description": "FairMailer API key (ce_live_... or ce_test_...). Optional if only calling check_dns.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
