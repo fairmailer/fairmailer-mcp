@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.fairmailer/mcp",
+  "title": "FairMailer",
+  "description": "Send transactional email, track delivery and check SPF and DMARC from Claude, Gemini and Cursor.",
+  "version": "0.3.0",
+  "websiteUrl": "https://fairmailer.com/integrations/mcp",
+  "repository": {
+    "url": "https://github.com/fairmailer/fairmailer-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://fairmailer.com/mcp"
+    }
+  ]
+}
